@@ -23,7 +23,7 @@ My background is 15+ years in IT infrastructure, networking, security and projec
 ## 𝗛𝗼𝘄 𝗮 𝘁𝘆𝗽𝗶𝗰𝗮𝗹 𝗯𝘂𝗶𝗹𝗱 𝘄𝗼𝗿𝗸𝘀
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[Ticket, form, email or call] --> B[Workflow in n8n]
   B --> C[AI model]
   C <--> D[(Your knowledge base)]
@@ -41,7 +41,7 @@ People stay in control. The AI prepares the work, and your team approves what ma
 
 A self hosted AI phone assistant. Tell it who to call and why. It phones the person, says that it is an AI, holds a real 2 way conversation, then emails you the summary, the next action and the transcript. It runs at $0 per month on free AI tiers, and you only pay your phone provider for calls.
 
-Built with Python, FastAPI, Docker, LiveKit, Asterisk, Google Gemini Live, n8n and an MCP server. Safety is built in: AI disclosure that can not be turned off, daily call limits, calling hours and a do not call list.
+Built with Python, FastAPI, Docker, LiveKit, Asterisk, Google Gemini Live, n8n and an MCP server. Safety is built in: AI disclosure that cannot be turned off, daily call limits, calling hours and a do not call list.
 
 <img src="https://raw.githubusercontent.com/samadfm/callclerk/main/docs/images/02-status.png" alt="callclerk console showing all system checks passing" width="620">
 
@@ -55,7 +55,7 @@ Built with Go and plain web technology, with automated tests and releases.
 
 ## 𝗜𝗻 𝗽𝗿𝗼𝗴𝗿𝗲𝘀𝘀
 
-* **AI receptionist.** Answers incoming calls, takes messages and passes on what matters. The next step after callclerk.
+* **AI receptionist.** Will answer incoming calls, take messages and pass on what matters. The next step after callclerk.
 * **AI video factory.** An automated pipeline that creates and publishes videos using n8n, Docker and Google AI tools, designed to run at zero extra cost.
 * **Security platform for small business.** A self hosted server with lightweight device agents for threat detection, patching and device control. In private development.
 
