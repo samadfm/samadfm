@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Samad Mohiuddin, AI Automation and Infrastructure Specialist">
+<rect width="1200" height="300" rx="14" fill="#0e1f1b"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<text x="60" y="122" font-size="54" font-weight="700" fill="#f3f7f4">Samad Mohiuddin</text>
+<text x="60" y="170" font-size="27" fill="#7fd6b0">AI Automation and Infrastructure Specialist</text>
+<text x="60" y="226" font-size="20" fill="#b7c7c0">AI agents, workflows and self hosted systems</text>
+<text x="60" y="254" font-size="20" fill="#b7c7c0">at near zero running cost</text>
+</g>
+<g fill="none" stroke="#3f7d68" stroke-width="2.5">
+<path d="M770 150H850M850 150C890 150 880 75 930 75M850 150H930M850 150C890 150 880 225 930 225M1010 75C1060 75 1050 150 1090 150M1010 150H1090M1010 225C1060 225 1050 150 1090 150"/></g>
+<g fill="#7fd6b0"><circle r="5"><animateMotion dur="5s" repeatCount="indefinite" path="M770 150H850C890 150 880 75 930 75H1010C1060 75 1050 150 1090 150"/></circle>
+<circle r="5"><animateMotion dur="5s" begin="-1.6s" repeatCount="indefinite" path="M770 150H850C890 150 880 225 930 225H1010C1060 225 1050 150 1090 150"/></circle></g>
+<g fill="#17352d" stroke="#7fd6b0" stroke-width="2"><rect x="700" y="124" width="84" height="52" rx="9"/><rect x="926" y="49" width="88" height="52" rx="9"/><rect x="926" y="124" width="88" height="52" rx="9"/><rect x="926" y="199" width="88" height="52" rx="9"/><rect x="1072" y="124" width="84" height="52" rx="9"/></g>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#f3f7f4" text-anchor="middle"><text x="742" y="156">Task</text><text x="970" y="81">Voice</text><text x="970" y="156">Agent</text><text x="970" y="231">Data</text><text x="1114" y="156">Done</text></g>
+</svg>
