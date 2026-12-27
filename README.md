@@ -2,38 +2,55 @@
 
 # 𝗔𝗜 𝗔𝘂𝘁𝗼𝗺𝗮𝘁𝗶𝗼𝗻 𝗮𝗻𝗱 𝗜𝗻𝗳𝗿𝗮𝘀𝘁𝗿𝘂𝗰𝘁𝘂𝗿𝗲 𝗦𝗽𝗲𝗰𝗶𝗮𝗹𝗶𝘀𝘁
 
-I help small and medium businesses put AI to work without a big monthly bill. I take a slow manual process, build an AI workflow around it, host it on infrastructure you own, and hand it over with documentation your team can follow.
+I help organisations run their own AI, on their own premises, connected to the tools they already use. Your data stays inside your building, your team gets smarter workflows, and you are not tied to a monthly subscription for every user.
 
-My background is 15+ years in IT infrastructure, networking, security and project delivery. That matters because an AI agent is only useful when the servers, access control, integrations and support behind it are done properly.
+I find the right open source tools for a problem, install and host them, test them properly, connect them together and automate the work around them. Behind that are 15+ years in IT infrastructure, networking, security and project delivery.
 
-**Available for hire.** Email [samadmohiuddinfm@gmail.com](mailto:samadmohiuddinfm@gmail.com) and tell me which task is wasting your time.
+**Available for hire.** Email [samadmohiuddinfm@gmail.com](mailto:samadmohiuddinfm@gmail.com) and tell me which problem you want solved.
 
-## 𝗪𝗵𝗮𝘁 𝗜 𝗰𝗮𝗻 𝗱𝗼 𝗳𝗼𝗿 𝘆𝗼𝘂
+## 𝗪𝗵𝗮𝘁 𝗜 𝗮𝗺 𝗰𝗮𝗽𝗮𝗯𝗹𝗲 𝗼𝗳
 
-| You need | What I build |
+| Capability | What that means for you |
 |---|---|
-| Fewer repetitive tasks | Workflows in n8n and Power Automate that connect your forms, email, CRM, documents and billing |
-| Faster customer support | AI assistants that read a request, find the right information, route it and draft a reply for your staff to approve |
-| Calls handled by AI | Voice agents that speak naturally on an ordinary SIP phone line and send you a summary |
-| AI that knows your business | Private knowledge search using a vector database and your own documents |
-| AI connected to your tools | MCP servers and API integrations, so assistants such as Claude can work with your systems under clear limits |
-| Lower software cost | Self hosted tools in place of per user subscriptions, with single sign on and secure access |
-| A project delivered properly | Scope, plan, vendors, testing, handover and training, run by a certified project manager |
+| **Private AI on your premises** | An AI assistant for your team that runs on your own hardware, with no company data sent to a public AI service |
+| **AI hardware and software selection** | Clear advice on which server, GPU, model and software you need, and what you can skip |
+| **AI agents and agentic workflows** | Agents that read, decide, look things up, use your tools and ask a person before anything important |
+| **Workflow automation** | Forms, email, CRM, tickets, documents and billing connected so nobody retypes the same data |
+| **AI that knows your business** | Search and answers from your own documents and records, using a vector database |
+| **Voice AI** | Phone assistants that work on an ordinary SIP line, hold a conversation and send a summary |
+| **Open source solutions** | The right self hosted tool found, tested, deployed and secured in place of another subscription |
+| **Integration** | MCP servers, REST APIs, webhooks and single sign on, so separate systems work as 1 |
+| **Security and infrastructure** | Servers, containers, networks, firewalls, VPN, access control and backups that hold it all up |
+| **Project delivery** | Requirements, plan, vendors, testing, training and handover, run by a certified project manager |
 
-## 𝗛𝗼𝘄 𝗮 𝘁𝘆𝗽𝗶𝗰𝗮𝗹 𝗯𝘂𝗶𝗹𝗱 𝘄𝗼𝗿𝗸𝘀
+## 𝗬𝗼𝘂𝗿 𝗼𝘄𝗻 𝗔𝗜, 𝗶𝗻𝘀𝗶𝗱𝗲 𝘆𝗼𝘂𝗿 𝗼𝘄𝗻 𝘄𝗮𝗹𝗹𝘀
+
+Public AI services are useful, but your data travels over the internet to somebody else and the bill grows with every user. For many organisations a private setup is a better fit. This is how I approach it:
+
+1. **Understand the work.** Which tasks take the most time, and which data must never leave.
+2. **Choose the pieces.** The hardware, open models and software that suit your workload and budget.
+3. **Host it on site.** AI models, chat interface, knowledge base and automation on servers you control.
+4. **Connect your tools.** Email, files, CRM, tickets and phones, with access limited by role.
+5. **Automate and improve.** Start with 1 useful workflow, measure it, then add the next.
+
+If a public model is the better choice for a task, I will say so and show you exactly what data it would see.
+
+## 𝗛𝗼𝘄 𝗮 𝗽𝗿𝗶𝘃𝗮𝘁𝗲 𝗔𝗜 𝘄𝗼𝗿𝗸𝗳𝗹𝗼𝘄 𝗳𝗶𝘁𝘀 𝘁𝗼𝗴𝗲𝘁𝗵𝗲𝗿
 
 ```mermaid
 flowchart TD
-  A[Ticket, form, email or call] --> B[Workflow in n8n]
-  B --> C[AI model]
-  C <--> D[(Your knowledge base)]
-  C --> E{Staff review}
-  E --> F[CRM, email or documents]
+  A[Ticket, form, email or call] --> B
+  subgraph S[Inside your premises]
+    B[Automation workflow] --> C[Private AI model]
+    C <--> D[(Your documents and data)]
+    C --> E{Staff review}
+    E --> F[CRM, email or files]
+  end
 ```
 
 People stay in control. The AI prepares the work, and your team approves what matters.
 
-## 𝗣𝘂𝗯𝗹𝗶𝗰 𝗽𝗿𝗼𝗷𝗲𝗰𝘁𝘀
+## 𝗟𝗶𝘃𝗲 𝗻𝗼𝘄
 
 ### 𝗰𝗮𝗹𝗹𝗰𝗹𝗲𝗿𝗸
 
@@ -53,11 +70,23 @@ A free prayer time display for homes and masjids that turns any spare TV, tablet
 
 Built with Go and plain web technology, with automated tests and releases.
 
-## 𝗜𝗻 𝗽𝗿𝗼𝗴𝗿𝗲𝘀𝘀
+## 𝗖𝗼𝗺𝗶𝗻𝗴 𝘀𝗼𝗼𝗻
 
-* **AI receptionist.** Will answer incoming calls, take messages and pass on what matters. The next step after callclerk.
-* **AI video factory.** An automated pipeline that creates and publishes videos using n8n, Docker and Google AI tools, designed to run at zero extra cost.
-* **Security platform for small business.** A self hosted server with lightweight device agents for threat detection, patching and device control. In private development.
+### 𝗔𝗜 𝗥𝗲𝗰𝗲𝗽𝘁𝗶𝗼𝗻𝗶𝘀𝘁
+
+The incoming side of callclerk. It is being built to answer calls, understand what the caller needs, take messages and pass the important ones to the right person, with the same aim of $0 per month in software cost.
+
+### 𝗥𝘂𝗿𝘂 𝗦𝗲𝗰𝘂𝗿𝗶𝘁𝘆
+
+A self hosted endpoint protection platform for small and medium businesses. A central server manages lightweight agents on Windows, macOS and Linux, and the plan covers malware protection, threat detection and response, patching, web filtering and USB control from 1 console. It is in active development and will be released as open source.
+
+### 𝗔𝗜 𝗩𝗶𝗱𝗲𝗼 𝗙𝗮𝗰𝘁𝗼𝗿𝘆
+
+A complete content pipeline for marketing people, built to run at zero extra cost:
+
+**Research** the topic, **write** the script, **render** the video, then **publish** it to social media.
+
+Built with n8n, Docker and Google AI tools.
 
 ## 𝗦𝗲𝗹𝗲𝗰𝘁𝗲𝗱 𝗰𝗹𝗶𝗲𝗻𝘁 𝗮𝗻𝗱 𝘄𝗼𝗿𝗸𝗽𝗹𝗮𝗰𝗲 𝗽𝗿𝗼𝗷𝗲𝗰𝘁𝘀
 
@@ -78,7 +107,7 @@ Names are kept confidential.
 
 | Area | Tools |
 |---|---|
-| AI | Gemini, Claude, Groq, OpenRouter, Open WebUI, MCP, Qdrant, retrieval with your own data |
+| AI | Local LLMs, Open WebUI, Qdrant, MCP, Gemini, Claude, Groq, OpenRouter |
 | Automation | n8n, Power Automate, REST APIs, webhooks, Python |
 | Hosting | Docker, Proxmox, VMware, Linux, Windows Server, Azure |
 | Data | PostgreSQL, MySQL, SQLite, Metabase |
@@ -89,7 +118,7 @@ Names are kept confidential.
 
 ## 𝗛𝗼𝘄 𝗜 𝘄𝗼𝗿𝗸
 
-1. **Start with the problem.** If a simple workflow solves it, I will not sell you an AI agent.
+1. **Research, install, test, then recommend.** I try tools myself before I suggest them, and if a simple workflow solves it I will not sell you an AI agent.
 2. **Keep running costs near zero.** Free tiers, open source and hardware you already own come first.
 3. **Secure by default.** Secrets stay private, access is limited, and AI actions have limits and logs.
 4. **Honest about how it is built.** I use AI assisted development, and I design, review and test what I deliver.
