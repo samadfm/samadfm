@@ -114,6 +114,24 @@ It is self hosted, never asks for a platform password, and new sales channels ca
 
 <img src="assets/philo.svg" alt="Philo design: 1 catalogue connected to a website, marketplaces, Google and Facebook" width="620">
 
+### 𝗪𝗮𝗸𝗮𝗙𝗹𝗼𝘄
+
+A lightweight, self hosted dealer management system for small and medium independent car yards and vehicle importers. Large dealer software gives small yards features they never use, while they still juggle spreadsheets and type the same listing twice. WakaFlow is being built to fix that, as open source.
+
+Planned features:
+
+* Vehicle tracking from import to sale
+* Landed cost ledger with the estimated profit on each vehicle
+* Automatic photo clean up: rotation, GPS removal and resizing
+* Document vault and compliance PDFs
+* Stock API for dealer websites, and adverts ready to paste
+* Sales paperwork, loan calculator and service logs
+* Default and custom reports
+
+The design, architecture and roadmap are done, and the first version of the backend is written. Screens and full testing are under way. Being built with Go, PostgreSQL, SvelteKit, Tailwind CSS, Docker Compose and Caddy.
+
+<img src="assets/wakaflow.svg" alt="WakaFlow planned workflow: import, prepare, list and sell a vehicle, with documents and reports" width="620">
+
 ## 𝗦𝗲𝗹𝗲𝗰𝘁𝗲𝗱 𝗰𝗹𝗶𝗲𝗻𝘁 𝗮𝗻𝗱 𝘄𝗼𝗿𝗸𝗽𝗹𝗮𝗰𝗲 𝗽𝗿𝗼𝗷𝗲𝗰𝘁𝘀
 
 Names are kept confidential.
