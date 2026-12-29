@@ -70,23 +70,49 @@ A free prayer time display for homes and masjids that turns any spare TV, tablet
 
 Built with Go and plain web technology, with automated tests and releases.
 
+<img src="assets/salah-screen.png" alt="Salah Screen showing a large clock, the next prayer countdown and the prayer times for the day" width="620">
+
+## 𝗢𝗽𝗲𝗻 𝘀𝗼𝘂𝗿𝗰𝗲, 𝗶𝗻 𝗮𝗰𝘁𝗶𝘃𝗲 𝗱𝗲𝘃𝗲𝗹𝗼𝗽𝗺𝗲𝗻𝘁
+
+### 𝗥𝘂𝗿𝘂 𝗦𝗲𝗰𝘂𝗿𝗶𝘁𝘆
+
+[**github.com/samadfm/ruru-security**](https://github.com/samadfm/ruru-security)
+
+A self hosted endpoint protection platform that a company can run for itself, on its own server. 1 web console manages the devices: antivirus settings, web filtering, firewall, USB control, updates and alerts. On Windows it manages Microsoft Defender instead of adding another antivirus engine.
+
+The code is public, but it is an early version and **not ready to deploy yet**. The first release is being kept simple on purpose: 1 company, 1 installation, easy to use. Hosted editions for home users and for IT service providers are planned for later.
+
+Built with Go, Svelte and PostgreSQL.
+
+<img src="assets/ruru-security.png" alt="Ruru Security console showing the protection overview page" width="620">
+
+*Development build with test data.*
+
 ## 𝗖𝗼𝗺𝗶𝗻𝗴 𝘀𝗼𝗼𝗻
+
+### 𝗔𝗜 𝗩𝗶𝗱𝗲𝗼 𝗙𝗮𝗰𝘁𝗼𝗿𝘆
+
+A complete content pipeline for marketing people. It **researches** the topic, **writes** the script, **checks** it, **renders** the video with voice and captions, then **publishes** it to YouTube, Facebook, Instagram and LinkedIn.
+
+It already runs every day for my own channels at zero extra cost. A version for other people to use is on the way. Built with n8n, Docker and Google AI tools.
+
+<img src="assets/ai-video-factory.jpg" alt="Frames from 3 short videos made by the AI Video Factory" width="620">
+
+*Frames from 3 videos it produced.*
 
 ### 𝗔𝗜 𝗥𝗲𝗰𝗲𝗽𝘁𝗶𝗼𝗻𝗶𝘀𝘁
 
 The incoming side of callclerk. It is being built to answer calls, understand what the caller needs, take messages and pass the important ones to the right person, with the same aim of $0 per month in software cost.
 
-### 𝗥𝘂𝗿𝘂 𝗦𝗲𝗰𝘂𝗿𝗶𝘁𝘆
+<img src="assets/ai-receptionist.svg" alt="Planned call flow: the AI answers, understands the need, then takes a message, passes the call on or sends a summary" width="620">
 
-A self hosted endpoint protection platform for small and medium businesses. A central server manages lightweight agents on Windows, macOS and Linux, and the plan covers malware protection, threat detection and response, patching, web filtering and USB control from 1 console. It is in active development and will be released as open source.
+### 𝗣𝗵𝗶𝗹𝗼, 𝘁𝗵𝗲 𝘂𝗻𝗶𝘃𝗲𝗿𝘀𝗮𝗹 𝗰𝗮𝘁𝗮𝗹𝗼𝗴𝘂𝗲
 
-### 𝗔𝗜 𝗩𝗶𝗱𝗲𝗼 𝗙𝗮𝗰𝘁𝗼𝗿𝘆
+For small shops that sell in more than 1 place. The owner edits a product once, and the price, stock and photos update on the website, marketplaces, Google and Facebook. When something sells on 1 channel, the stock is updated on the others.
 
-A complete content pipeline for marketing people, built to run at zero extra cost:
+It is self hosted, never asks for a platform password, and new sales channels can be added as separate connectors. The connector design, the database and the first 2 connectors are written. The sync engine is next. Being built with Go, PostgreSQL and Svelte.
 
-**Research** the topic, **write** the script, **render** the video, then **publish** it to social media.
-
-Built with n8n, Docker and Google AI tools.
+<img src="assets/philo.svg" alt="Philo design: 1 catalogue connected to a website, marketplaces, Google and Facebook" width="620">
 
 ## 𝗦𝗲𝗹𝗲𝗰𝘁𝗲𝗱 𝗰𝗹𝗶𝗲𝗻𝘁 𝗮𝗻𝗱 𝘄𝗼𝗿𝗸𝗽𝗹𝗮𝗰𝗲 𝗽𝗿𝗼𝗷𝗲𝗰𝘁𝘀
 
