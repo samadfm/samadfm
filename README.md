@@ -23,17 +23,49 @@ I find the right open source tools for a problem, install and host them, test th
 | **Security and infrastructure** | Servers, containers, networks, firewalls, VPN, access control and backups that hold it all up |
 | **Project delivery** | Requirements, plan, vendors, testing, training and handover, run by a certified project manager |
 
-## 𝗬𝗼𝘂𝗿 𝗼𝘄𝗻 𝗔𝗜, 𝗶𝗻𝘀𝗶𝗱𝗲 𝘆𝗼𝘂𝗿 𝗼𝘄𝗻 𝘄𝗮𝗹𝗹𝘀
+## 𝗣𝗿𝗶𝘃𝗮𝘁𝗲 𝗔𝗜 𝗳𝗼𝗿 𝘆𝗼𝘂𝗿 𝗼𝗿𝗴𝗮𝗻𝗶𝘀𝗮𝘁𝗶𝗼𝗻
 
-Public AI services are useful, but your data travels over the internet to somebody else and the bill grows with every user. For many organisations a private setup is a better fit. This is how I approach it:
+Your team wants the help that public AI services give. You do not want company data sitting in somebody else's cloud. I design and build private AI systems that run on your own hardware, inside your own network, using open source tools. I have built AI infrastructure for 1 company and suggested solutions to several others.
 
-1. **Understand the work.** Which tasks take the most time, and which data must never leave.
-2. **Choose the pieces.** The hardware, open models and software that suit your workload and budget.
-3. **Host it on site.** AI models, chat interface, knowledge base and automation on servers you control.
-4. **Connect your tools.** Email, files, CRM, tickets and phones, with access limited by role.
-5. **Automate and improve.** Start with 1 useful workflow, measure it, then add the next.
+**What you get**
 
-If a public model is the better choice for a task, I will say so and show you exactly what data it would see.
+* A chat assistant for your staff, opened with their normal company login
+* Answers from your own business data and documents, with the source shown
+* Reports and numbers taken from your real records, not guessed
+* Routine work prepared by AI, with a person approving anything important
+* A log of every question and every action
+* No licence fee per user for the open source software
+
+**How it works**
+
+1. **Your systems stay as they are.** A copy of the data you choose is kept up to date in a separate SQL database. The AI reads the copy, never the original.
+2. **Your documents become searchable.** PDF, Word, Excel and text files are read. Written content goes into a vector database, and tables go into the SQL database.
+3. **An open source language model runs on your server.** I test several on your own questions and use the one that answers best.
+4. **A controlled gateway connects your tools.** Each person sees only what they are already allowed to see.
+5. **The internet connection can stay closed.** The system keeps working without it, as long as the tools it reads are also on your network.
+
+### 𝗛𝗮𝗿𝗱𝘄𝗮𝗿𝗲 𝗲𝘅𝗮𝗺𝗽𝗹𝗲𝘀
+
+| Size | Staff | Company data | Example hardware | Approximate hardware cost |
+|---|---|---|---|---|
+| Pilot | Up to 25 | Up to 500 GB | 1 GPU with 24 to 32 GB, 64 GB RAM, 2 TB SSD | US$5,000 to 11,000 |
+| Team | Up to 50 | Up to 2.5 TB | 1 GPU with 96 GB, 128 GB RAM, 8 TB SSD | US$27,000 to 32,000 |
+| Business | Up to 100 | Up to 5 TB | 2 GPUs with 96 GB each, 256 GB RAM, 16 TB SSD | US$47,000 to 59,000 |
+| Large | Up to 200 | Up to 10 TB | 4 GPUs with 96 GB each, 512 GB RAM, 32 TB SSD | US$90,000 to 173,000 |
+
+Prices are examples based on US listings from December 2026, before tax and delivery. They change often and depend on your location and supplier. For the 3 larger sizes, the RAM and SSD shown can add to the price. You receive a current quote before you buy anything.
+
+Staff numbers are estimates and assume that about 1 person in 5 uses the system at the same moment. Long documents and heavy automation need more. The final size is confirmed with a load test.
+
+**Quoted separately:** design, deployment, connection to your tools, training, support, backup hardware, battery backup and any network changes.
+
+### 𝗦𝗲𝗰𝘂𝗿𝗶𝘁𝘆 𝗶𝘀 𝗽𝗮𝗿𝘁 𝗼𝗳 𝘁𝗵𝗲 𝗱𝗲𝘀𝗶𝗴𝗻
+
+Keeping AI on site removes the need to send company data to a public AI service. It does not make anyone immune to attack. The design includes read only access to data, permission checks for each user, blocked outbound traffic, encrypted disks, activity logs and tested offline backups.
+
+### 𝗦𝘁𝗮𝗿𝘁 𝘀𝗺𝗮𝗹𝗹
+
+We pick 1 department, 1 problem and 50 real questions. You see how many the system answers correctly before you pay for anything bigger. A very small team with no sensitive data may spend less on a business cloud plan. If that is you, I will say so.
 
 ## 𝗛𝗼𝘄 𝗮 𝗽𝗿𝗶𝘃𝗮𝘁𝗲 𝗔𝗜 𝘄𝗼𝗿𝗸𝗳𝗹𝗼𝘄 𝗳𝗶𝘁𝘀 𝘁𝗼𝗴𝗲𝘁𝗵𝗲𝗿
 
@@ -165,7 +197,7 @@ Names are kept confidential.
 1. **Research, install, test, then recommend.** I try tools myself before I suggest them, and if a simple workflow solves it I will not sell you an AI agent.
 2. **Keep running costs near zero.** Free tiers, open source and hardware you already own come first.
 3. **Secure by default.** Secrets stay private, access is limited, and AI actions have limits and logs.
-4. **Honest about how it is built.** I use AI assisted development, and I design, review and test what I deliver.
+4. **Honest about how it is built.** I am an infrastructure and solutions person, not a traditional software developer. I bring the idea, the design and the testing, and I use AI coding tools to write the code.
 5. **Clean handover.** You own the system, the data and the documentation.
 
 ## 𝗪𝗼𝗿𝗸 𝘄𝗶𝘁𝗵 𝗺𝗲
